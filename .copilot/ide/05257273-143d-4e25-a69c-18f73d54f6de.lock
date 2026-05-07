@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-d1fb4e97-25bd-4efb-9e4b-21fd9b7f98b6.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce b962e021-90b8-47a4-b399-248c0ff562b3"
+  },
+  "pid": 11656,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1774568034227,
+  "workspaceFolders": [
+    "c:\\Users\\yurei\\Downloads\\js\\modulo2"
+  ],
+  "isTrusted": true
+}

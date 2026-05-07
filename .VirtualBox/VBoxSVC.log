@@ -1,0 +1,261 @@
+00:00:00.003352 main     VirtualBox COM Server 7.1.12 r169651 win.amd64 (Jul 14 2025 14:22:58) release log
+00:00:00.003354 main     Log opened 2025-11-24T01:22:44.181475300Z
+00:00:00.003354 main     Build Type: release
+00:00:00.003358 main     OS Product: Windows 11
+00:00:00.003359 main     OS Release: 10.0.26100
+00:00:00.003359 main     OS Service Pack: 
+00:00:00.054274 main     DMI Product Name: 81W3
+00:00:00.070384 main     DMI Product Version: IdeaPad 3 14ARE05
+00:00:00.070400 main     Firmware type: UEFI
+00:00:00.070888 main     Secure Boot: Enabled
+00:00:00.070897 main     Host RAM: 7542MB (7.3GB) total, 637MB available
+00:00:00.070901 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.070901 main     Process ID: 11988
+00:00:00.070901 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.070904 main     Windows Features:
+00:00:00.070904 main       Core Isolation (Memory Integrity): Not supported
+00:00:00.164850          VirtualBox: object creation starts
+00:00:00.165136          Home directory: 'C:\Users\yurei\.VirtualBox'
+00:00:00.165278          Installed Drivers:
+00:00:00.199800          Loading settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.203002          usbLibGetDevices: Starting USB device enumeration
+00:00:00.223169          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&2117f98d&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+00:00:00.223490          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1e9a8d0&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+00:00:00.226733          usbLibGetDevices: Found 4 USB devices, 0 captured
+00:00:00.226801          USB: Unknown USB device detected (idVendor: 0x0cf3, idProduct: 0xe300)
+00:00:00.226813          USB: Unknown USB device detected (idVendor: 0x13d3, idProduct: 0x5a08)
+00:00:00.359088          HostDnsMonitor: initializing
+00:00:00.369117          HostDnsMonitor: updating information
+00:00:00.369145          HostDnsMonitor: old information
+00:00:00.369146            no server entries
+00:00:00.369147            no domain set
+00:00:00.369147            no search string entries
+00:00:00.369147          HostDnsMonitor: new information
+00:00:00.369148            server 1: 200.21.200.80
+00:00:00.369148            server 2: 200.21.200.10
+00:00:00.369149            no domain set
+00:00:00.369149            no search string entries
+00:00:00.430407          VD: VDInit finished with VINF_SUCCESS
+00:00:00.435464          Platform architecture set to 'x86'
+00:00:00.449671          Loading settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox" with version "1.19-windows"
+00:00:00.454769          Platform architecture set to 'x86'
+00:00:00.456779          VirtualBox: object created
+00:00:00.623642          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.627368          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:00:00.627628          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.631353          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:00:00.631642          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.634913          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:00:01.629794          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:01.633716          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:00:01.635754          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:01.639622          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:00:01.640439          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:01.645055          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:00:01.646788          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:01.650375          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:00:01.651810          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:01.656122          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:00:01.662132          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:01.672591          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:00:01.672691          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:01.676410          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:00:01.837146          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:01.969370          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:04.652005          Launched VM: 1358060288 pid: 23260 (0x5adc) frontend: GUI/Qt name: badstore
+00:00:04.690498          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:04.711187          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:10.017098          Platform architecture set to 'x86'
+00:00:10.106287          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:10.110272          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:10.662832          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:00:10.744982          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:12.722965          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:12.732471          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:12.733785          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:12.751278          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:00:12.788096          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:12.791497          Saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox" with version "1.19-windows"
+00:00:12.795952          Finished saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox"
+00:00:12.812829          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:12.816544          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:00:13.976322          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:13.977155          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:13.977890          HostDnsMonitorProxy::GetDomainName: no domain set
+00:00:13.977939          HostDnsMonitorProxy::GetNameServers:
+00:00:13.977948            name server 1: 200.21.200.80
+00:00:13.977953            name server 2: 200.21.200.10
+00:00:13.977992          HostDnsMonitorProxy::GetSearchStrings:
+00:00:13.978001            no search string entries
+00:00:14.014100          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:14.058569          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:14.114333          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:00:16.856523          Saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox" with version "1.19-windows"
+00:00:16.859977          Finished saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox"
+00:00:16.867429          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:16.887747          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:02:45.564858          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:02:45.568209          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:03:12.273232          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:03:12.276584          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:03:12.626357          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:03:12.632584          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:03:13.018228          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:03:13.022273          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:03:16.522388          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:03:16.528714          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Paused)}, preserve=false aResultDetail=0
+00:03:16.597440          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:03:18.054855          Saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox" with version "1.19-windows"
+00:03:18.059780          Finished saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox"
+00:03:18.069584          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:03:18.087462          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:03:18.090993          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:03:18.099325          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:03:18.107440          ERROR [COM]: aRC=E_INVALIDARG (0x80070057) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={Properties with TRANSIENT or TRANSRESET flag cannot be set or modified if VM is not running}, preserve=false aResultDetail=0
+00:03:19.090856          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:03:19.111839          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:03:29.482218          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:03:29.497524          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:03:29.833958          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:03:29.836677          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:03:33.035134          Platform architecture set to 'x86'
+00:03:33.038793          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:03:33.318869          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:03:33.325611          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:03:44.028170          Platform architecture set to 'x86'
+00:03:44.078366          Saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox" with version "1.19-windows"
+00:03:44.082007          Finished saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox"
+00:03:44.130934          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:03:44.133815          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:03:44.951943          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:03:44.969012          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:03:48.691476          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:03:48.706650          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:03:49.038659          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:03:49.041770          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:03:49.569521          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:03:49.573886          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:03:52.529286          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:03:52.544093          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:03:54.751911          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:03:54.766997          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:03:57.717048          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:03:57.733217          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:03:58.070474          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:03:58.073655          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:03:59.354965          Launched VM: 1358347504 pid: 19628 (0x4cac) frontend: GUI/Qt name: badstore
+00:03:59.386647          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:03:59.406031          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:04:04.088374          Platform architecture set to 'x86'
+00:04:04.167917          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:04.170741          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:04:04.644043          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:04:04.703859          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:04:05.763548          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:04:05.768870          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:05.774716          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:04:05.785972          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:04:05.805673          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:04:05.807467          Saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox" with version "1.19-windows"
+00:04:05.811292          Finished saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox"
+00:04:05.827812          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:05.830806          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:04:06.356542          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:04:06.356907          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:04:06.357478          HostDnsMonitorProxy::GetDomainName: no domain set
+00:04:06.357585          HostDnsMonitorProxy::GetNameServers:
+00:04:06.357600            name server 1: 200.21.200.80
+00:04:06.357611            name server 2: 200.21.200.10
+00:04:06.357681          HostDnsMonitorProxy::GetSearchStrings:
+00:04:06.357696            no search string entries
+00:04:06.378657          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:04:06.432883          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:06.464631          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:04:09.229045          Saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox" with version "1.19-windows"
+00:04:09.244074          Finished saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox"
+00:04:09.249828          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:04:09.268546          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:07:29.206267          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:07:29.210616          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:08:14.379452          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:08:14.383747          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:08:14.384501          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:08:14.387974          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:08:14.388046          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:08:14.391655          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:08:18.497472          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:08:18.503941          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Paused)}, preserve=false aResultDetail=0
+00:08:18.506721          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:08:20.410148          Saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox" with version "1.19-windows"
+00:08:20.414951          Finished saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox"
+00:08:20.423059          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:08:20.427540          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:08:20.429500          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:08:20.441978          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:08:20.447179          ERROR [COM]: aRC=E_INVALIDARG (0x80070057) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={Properties with TRANSIENT or TRANSRESET flag cannot be set or modified if VM is not running}, preserve=false aResultDetail=0
+00:08:21.446094          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:08:21.464674          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:08:30.734635          Saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:08:30.749731          Finished saving settings file "C:\Users\yurei\.VirtualBox\VirtualBox.xml"
+00:08:31.095984          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:08:31.099035          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:08:32.163892          Launched VM: 1358252080 pid: 23688 (0x5c88) frontend: GUI/Qt name: badstore
+00:08:32.195766          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:08:32.215477          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:08:37.345519          Platform architecture set to 'x86'
+00:08:37.429951          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:08:37.433821          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:08:37.900990          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:08:37.957655          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:08:39.141928          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:08:39.144839          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:08:39.152940          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:08:39.159832          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:08:39.185864          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:08:39.188552          Saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox" with version "1.19-windows"
+00:08:39.193613          Finished saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox"
+00:08:39.204010          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:08:39.207744          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:08:39.373975          NetworkServiceRunning: started 'VBoxNetDHCP.exe', pid 00005be4
+00:08:39.837634          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:08:39.837995          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:08:39.838639          HostDnsMonitorProxy::GetDomainName: no domain set
+00:08:39.838775          HostDnsMonitorProxy::GetNameServers:
+00:08:39.838795            name server 1: 200.21.200.80
+00:08:39.838809            name server 2: 200.21.200.10
+00:08:39.838901          HostDnsMonitorProxy::GetSearchStrings:
+00:08:39.838921            no search string entries
+00:08:39.855371          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:08:39.876889          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:08:39.903020          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:08:42.698233          Saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox" with version "1.19-windows"
+00:08:42.701591          Finished saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox"
+00:08:42.708372          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:08:42.728488          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:19:50.886754 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:19:50.905862 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&2117f98d&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+00:19:50.906149 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1e9a8d0&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+00:19:50.906490 USBPROXY usbLibGetDevices: Found 4 USB devices, 0 captured
+00:56:53.340353 dns-monitor HostDnsMonitor: updating information
+00:56:53.341229 dns-monitor HostDnsMonitor: unchanged
+01:31:36.783238          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+01:31:36.802238          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:31:36.813114          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Paused)}, preserve=false aResultDetail=0
+01:31:40.859161          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+01:31:40.869705          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:31:40.881864          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Stopping)}, preserve=false aResultDetail=0
+01:31:40.886575          Saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox" with version "1.19-windows"
+01:31:40.894316          Finished saving settings file "C:\Users\yurei\VirtualBox VMs\badstore\badstore.vbox"
+01:31:40.906170          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+01:31:40.919175          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:31:40.937322          ERROR [COM]: aRC=E_INVALIDARG (0x80070057) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={Properties with TRANSIENT or TRANSRESET flag cannot be set or modified if VM is not running}, preserve=false aResultDetail=0
+01:31:40.948145          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+01:31:42.426233          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:31:42.445749          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+01:31:51.832762 main     VirtualBox: object deletion starts
+01:31:51.833013 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Medium 'C:\Users\yurei\VirtualBox VMs\badstore\badstore-disk1.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+01:31:51.834139 main     NetworkServiceRunning: killing VBoxNetDHCP.exe, pid 00005be4...
+01:31:51.840294 main     HostDnsMonitor: shutting down ...
+01:31:51.840667 main     HostDnsMonitor: shut down
+01:31:51.843430 Watcher  ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={d644ad1e-c501-4fc7-9ab6-aa6d763bc540} aComponent={VirtualBoxWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+01:31:51.843653 main     VirtualBox: object deleted
